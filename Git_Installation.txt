@@ -1,0 +1,13 @@
+1. Local setup
+
+https://git-scm.com/install/windows
+
+2. On Ubuntu Server Setup
+
+sudo apt update
+sudo apt install git -y
+
+
+Verify installation:
+
+git --version
